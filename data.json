@@ -1,0 +1,18 @@
+{
+  "users": {
+    "4233550005": {
+      "nama": "Evelyn Keisha Silalahi",
+      "kelas": "PSIK 23A",
+      "role": "mahasiswa",
+      "registered_at": "2025-11-15T12:16:52"
+    }
+  },
+  "attendance": {
+    "2025-11-15": {
+      "4233550005": {
+        "timestamp": "2025-11-15T08:15:42",
+        "status": "hadir"
+      }
+    }
+  }
+}

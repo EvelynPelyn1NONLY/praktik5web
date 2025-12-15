@@ -1,0 +1,219 @@
+/* --- Global & App Styles --- */
+.App {
+  max-width: 1200px; /* [cite: 3] */
+  margin: 0 auto; /* [cite: 4] */
+  padding: 20px; /* [cite: 5] */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* [cite: 6] */
+}
+
+/* --- Event Demo Styles --- */
+.event-demo {
+  background: #f8f9fa; /* [cite: 10] */
+  padding: 20px; /* [cite: 11] */
+  border-radius: 10px; /* [cite: 12] */
+  margin-bottom: 30px; /* [cite: 13] */
+  border-left: 4px solid #007bff; /* [cite: 14] */
+}
+
+.button-group {
+  display: flex; /* [cite: 18] */
+  gap: 10px; /* [cite: 19] */
+  margin: 20px 0; /* [cite: 20] */
+  flex-wrap: wrap; /* [cite: 21] */
+}
+
+.btn {
+  padding: 10px 20px; /* [cite: 25] */
+  border: none; /* [cite: 26] */
+  border-radius: 5px; /* [cite: 27] */
+  cursor: pointer; /* [cite: 28] */
+  font-weight: bold; /* [cite: 29] */
+  transition: all 0.3s ease; /* [cite: 30] */
+}
+
+.btn-primary {
+  background: #007bff; /* [cite: 34] */
+  color: white; /* [cite: 35] */
+}
+
+.btn-secondary {
+  background: #6c757d; /* [cite: 39] */
+  color: white; /* [cite: 40] */
+}
+
+.btn-warning {
+  background: #ffc107; /* [cite: 44] */
+  color: black; /* [cite: 45] */
+}
+
+.btn-success {
+  background: #28a745; /* [cite: 49] */
+  color: white; /* [cite: 50] */
+}
+
+.btn:hover {
+  opacity: 0.9; /* [cite: 54] */
+  transform: translateY(-2px); /* [cite: 55] */
+}
+
+.mouse-area {
+  background: #e9ecef; /* [cite: 59] */
+  padding: 20px; /* [cite: 60] */
+  border-radius: 8px; /* [cite: 61] */
+  margin: 20px 0; /* [cite: 62] */
+  border: 2px dashed #dee2e6; /* [cite: 63] */
+  text-align: center; /* [cite: 64] */
+}
+
+.keyboard-demo {
+  margin: 20px 0; /* [cite: 68] */
+}
+
+.keyboard-input {
+  width: 100%; /* [cite: 72] */
+  max-width: 400px; /* [cite: 73] */
+  padding: 10px; /* [cite: 74] */
+  border: 2px solid #dee2e6; /* [cite: 75] */
+  border-radius: 5px; /* [cite: 76] */
+  font-size: 16px; /* [cite: 77] */
+}
+
+.key-info {
+  background: #d1ecf1; /* [cite: 81] */
+  padding: 10px; /* [cite: 82] */
+  border-radius: 5px; /* [cite: 83] */
+  margin-top: 10px; /* [cite: 84] */
+  display: inline-block;
+  font-family: monospace;
+}
+
+.message-box {
+  background: #d4edda; /* [cite: 88] */
+  color: #155724; /* [cite: 89] */
+  padding: 15px; /* [cite: 90] */
+  border-radius: 5px; /* [cite: 91] */
+  margin: 15px 0; /* [cite: 92] */
+  border: 1px solid #c3e6cb; /* [cite: 93] */
+}
+
+/* --- Form Demo Styles --- */
+.form-demo {
+  background: #fff; /* [cite: 98] */
+  padding: 20px; /* [cite: 99] */
+  border-radius: 10px; /* [cite: 100] */
+  border: 1px solid #dee2e6; /* [cite: 101] */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* [cite: 102] */
+}
+
+.form-container {
+  display: grid; /* [cite: 106] */
+  gap: 20px; /* [cite: 107] */
+  margin-bottom: 30px; /* [cite: 108] */
+}
+
+.form-group {
+  display: flex; /* [cite: 112] */
+  flex-direction: column; /* [cite: 113] */
+}
+
+.form-label {
+  font-weight: bold; /* [cite: 117] */
+  margin-bottom: 5px; /* [cite: 118] */
+  color: #495057; /* [cite: 119] */
+}
+
+.form-input,
+.form-select {
+  padding: 12px; /* [cite: 123] */
+  border: 2px solid #e9ecef; /* [cite: 125] */
+  border-radius: 5px; /* [cite: 126] */
+  font-size: 16px; /* [cite: 127] */
+  transition: border-color 0.3s ease; /* [cite: 128] */
+}
+
+.form-input:focus,
+.form-select:focus {
+  outline: none; /* */
+  border-color: #007bff; /* [cite: 134] */
+}
+
+.form-input.error,
+.form-select.error {
+  border-color: #dc3545; /* [cite: 138, 140] */
+}
+
+.error-text {
+  color: #dc3545; /* [cite: 143] */
+  font-size: 14px; /* [cite: 144] */
+  margin-top: 5px; /* [cite: 145] */
+}
+
+.radio-group {
+  display: flex; /* [cite: 149] */
+  gap: 20px; /* [cite: 150] */
+  margin-top: 5px; /* [cite: 151] */
+}
+
+.radio-label,
+.checkbox-label {
+  display: flex; /* [cite: 156] */
+  align-items: center; /* [cite: 157] */
+  gap: 8px; /* [cite: 158] */
+  cursor: pointer; /* [cite: 159] */
+}
+
+.checkbox-group {
+  margin-top: 10px; /* [cite: 163] */
+}
+
+.form-buttons {
+  display: flex; /* [cite: 167] */
+  gap: 10px; /* [cite: 168] */
+  margin-top: 20px; /* [cite: 169] */
+  justify-content: flex-end; /* Menambahkan ini untuk merapikan tombol */
+}
+
+.success-message {
+  background: #d4edda; /* [cite: 173] */
+  color: #155724; /* [cite: 174] */
+  padding: 15px; /* [cite: 175] */
+  border-radius: 5px; /* [cite: 176] */
+  margin-bottom: 20px; /* [cite: 177] */
+  border: 1px solid #c3e6cb; /* [cite: 178] */
+  text-align: center; /* [cite: 179] */
+  font-weight: bold; /* [cite: 180] */
+}
+
+.data-preview {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f8f9fa; /* Warna latar belakang untuk kotak pratinjau data */
+  border-radius: 5px; /* [cite: 186] */
+  margin-top: 20px; /* [cite: 187] */
+}
+
+.data-preview pre {
+  background: #e9ecef; /* [cite: 191] */
+  padding: 15px; /* [cite: 192] */
+  border-radius: 5px; /* [cite: 193] */
+  overflow-x: auto; /* [cite: 194] */
+  font-size: 14px; /* [cite: 195] */
+  white-space: pre-wrap; /* Agar teks panjang tidak melebar keluar */
+  word-wrap: break-word;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) { /* [cite: 199] */
+  .button-group {
+    flex-direction: column; /* [cite: 201] */
+  }
+
+  .form-buttons {
+    flex-direction: column; /* [cite: 205] */
+  }
+
+  .radio-group {
+    flex-direction: column; /* [cite: 209] */
+    gap: 10px; /* [cite: 210] */
+  }
+}
